@@ -1,0 +1,1 @@
+-- Applying NOT NULL Constraint in a Table
